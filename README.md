@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="assets/readme/logo.png" alt="CS Launcher Plus" width="140">
+<img src="assets/readme/logo.png" alt="Masterix Launcher" width="140">
 
-# CS Launcher Plus
+# Masterix Launcher
 
 **Minecraft: Java Edition on Android — fast, modern, and now with two engines.**
 
-<sub>by CRAFT STUDIO</sub>
+<sub>by AbhayTheMaster</sub>
 
 <br>
 
-<a href="https://github.com/craftstudioteam/CS-LAUNCHER-PLUS/releases/latest"><img src="https://img.shields.io/github/v/release/craftstudioteam/CS-LAUNCHER-PLUS?style=for-the-badge&label=Latest&color=C6C6CE" alt="Latest release"></a>
+<a href="https://github.com/fryush35-cmd/CSL2-test/releases/latest"><img src="https://img.shields.io/github/v/release/fryush35-cmd/CSL2-test?style=for-the-badge&label=Latest&color=C6C6CE" alt="Latest release"></a>
 &nbsp;
-<a href="https://github.com/craftstudioteam/CS-LAUNCHER-PLUS/releases"><img src="https://img.shields.io/github/downloads/craftstudioteam/CS-LAUNCHER-PLUS/total?style=for-the-badge&color=2ea043" alt="Downloads"></a>
+<a href="https://github.com/fryush35-cmd/CSL2-test/releases"><img src="https://img.shields.io/github/downloads/fryush35-cmd/CSL2-test/total?style=for-the-badge&color=2ea043" alt="Downloads"></a>
 &nbsp;
 <img src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 5.0+">
 &nbsp;
@@ -20,32 +20,32 @@
 
 <br><br>
 
-<a href="https://github.com/craftstudioteam/CS-LAUNCHER-PLUS/releases/latest"><img src="https://img.shields.io/badge/Download%20APK-Latest%20Release-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Download APK"></a>
+<a href="https://github.com/fryush35-cmd/CSL2-test/releases/latest"><img src="https://img.shields.io/badge/Download%20APK-Latest%20Release-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Download APK"></a>
 &nbsp;
 <a href="https://discord.gg/dmteYqZZyY"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 &nbsp;
 <a href="https://youtube.com/@craft-studio-official"><img src="https://img.shields.io/badge/YouTube-Craft%20Studio-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 &nbsp;
-<a href="https://official.craftstudios.site"><img src="https://img.shields.io/badge/Website-craftstudios.site-16161A?style=for-the-badge" alt="Website"></a>
+<a href="https://github.com/fryush35-cmd/CSL2-test"><img src="https://img.shields.io/badge/Website-craftstudios.site-16161A?style=for-the-badge" alt="Website"></a>
 
 <br><br>
 
-<img src="assets/readme/screenshots/home.png" alt="CS Launcher Plus — home" width="100%">
+<img src="assets/readme/screenshots/home.png" alt="Masterix Launcher — home" width="100%">
 
 </div>
 
 ---
 
-## What is CS Launcher Plus?
+## What is Masterix Launcher?
 
-CS Launcher Plus lets you play **Minecraft: Java Edition** on your Android phone or tablet — every
+Masterix Launcher lets you play **Minecraft: Java Edition** on your Android phone or tablet — every
 version from the earliest alphas to the newest **26.x** snapshots, with Forge, Fabric, NeoForge, Quilt,
 OptiFine, shaders, resource packs and modpacks from Modrinth and CurseForge.
 
 Version **1.6** is the biggest update so far: a second game engine written in Rust, a built-in friends
 system, one-tap multiplayer hosting and voice chat — all inside the launcher you already know.
 
-> You need your own Minecraft: Java Edition account to play online. CS Launcher Plus is not affiliated
+> You need your own Minecraft: Java Edition account to play online. Masterix Launcher is not affiliated
 > with Mojang Studios or Microsoft and ships none of their code or assets.
 
 ---
@@ -56,14 +56,14 @@ system, one-tap multiplayer hosting and voice chat — all inside the launcher y
 
 <img src="assets/readme/screenshots/cs-rust-edition.png" alt="CS Rust Edition" width="100%">
 
-**CS Rust Edition** (shown in the app as **CS Engine — Powered by Craft Studio**) is a complete Minecraft
+**CS Rust Edition** (shown in the app as **CS Engine — Powered by AbhayTheMaster**) is a complete Minecraft
 Java 26.3 client rewritten in Rust and rendered with Vulkan. No Java runtime, no translation layers,
 far less memory — it starts in seconds and runs smoothly on phones that struggle with the Java engine.
 
 - Pick it when you create a profile: **Java engine** or **CS Rust Edition**, side by side.
 - Same CS controls, cursor, keyboard and settings in both engines.
 - Sandboxed `.hmod` mods, shaders and resource packs, a built-in mod browser.
-- Craft Studio title screen, loading screen and in-game menu with your 3D skin.
+- AbhayTheMaster title screen, loading screen and in-game menu with your 3D skin.
 - Android 9+ · 64-bit (arm64). Source: [craftstudioteam/cs-rust-edition-](https://github.com/craftstudioteam/cs-rust-edition-) (MIT).
 
 ### CS Friends
@@ -99,7 +99,7 @@ A friends system that lives in the launcher **and** in the game.
 
 | Area | What changed |
 |:--|:--|
-| **Renderers** | New **CSGE** renderer (Craft Studio Graphics Engine, a MobileGlues build with 26.3 shader fixes) next to Holy GL4ES, LTW, MobileGlues, Zink and Virgl. Per-renderer icons and a redesigned renderer picker. |
+| **Renderers** | New **CSGE** renderer (AbhayTheMaster Graphics Engine, a MobileGlues build with 26.3 shader fixes) next to Holy GL4ES, LTW, MobileGlues, Zink and Virgl. Per-renderer icons and a redesigned renderer picker. |
 | **Cursor** | Your own in-game pointer: any image, click point, size — for both engines. |
 | **Controls** | CS Control System on both engines; keybinds page; cursor behaves like PojavLauncher. |
 | **Accounts** | Local accounts by default; Microsoft, Ely.by and custom Yggdrasil servers (authlib-injector) with one-field "Add auth server". Animated account creation, Steve as default skin, skin editor. |
@@ -132,7 +132,7 @@ A friends system that lives in the launcher **and** in the game.
 ## Install
 
 1. Download `CS-Launcher-Plus-release.apk` from the
-   [latest release](https://github.com/craftstudioteam/CS-LAUNCHER-PLUS/releases/latest).
+   [latest release](https://github.com/fryush35-cmd/CSL2-test/releases/latest).
 2. Allow installs from your browser / file manager if Android asks.
 3. Open the launcher, accept the terms, add an account (local is fine) and press **PLAY**.
 
@@ -161,19 +161,19 @@ A friends system that lives in the launcher **and** in the game.
 
 - **Discord:** <https://discord.gg/dmteYqZZyY> — support, Pro upgrade, announcements
 - **YouTube:** <https://youtube.com/@craft-studio-official> — tutorials and showcases
-- **Website:** <https://official.craftstudios.site>
+- **Website:** <https://github.com/fryush35-cmd/CSL2-test>
 - **Issues:** use the GitHub issue tracker of this repository; share logs with the in-app **Share log** button.
 
 ---
 
 ## License and credits
 
-CS Launcher Plus is free software under the **GNU LGPL v3**, a fork of the
+Masterix Launcher is free software under the **GNU LGPL v3**, a fork of the
 [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) family
 ([Amethyst](https://github.com/AngelAuraMC/Amethyst-Android)).
 **CS Rust Edition** is **MIT** licensed, derived from [Horizon](https://github.com/horizon-rust/horizon)
 by Ludovic Marie and the Horizon contributors and [Horizon Android](https://github.com/Vasysik/horizon-android)
-by Vasysik; Craft Studio's changes are published under the same license at
+by Vasysik; AbhayTheMaster's changes are published under the same license at
 [craftstudioteam/cs-rust-edition-](https://github.com/craftstudioteam/cs-rust-edition-).
 
 Every bundled component, author and license is listed in the app under **About › Legal › Open source
@@ -181,11 +181,11 @@ notices**, and in `NOTICE` / `assets/licenses` in this repository. Highlights: O
 LWJGL (BSD-3), GLFW / SDL3 (zlib), Holy GL4ES, Mesa/Zink (MIT), LTW (LGPL-3), MobileGlues / CSGE (LGPL-2.1),
 wgpu, winit, e4mc (MIT/Apache-2.0), authlib-injector (AGPL-3, separate program).
 
-Minecraft is a trademark of Mojang Synergies AB / Microsoft. "Craft Studio", "CS Launcher Plus",
-"CS Engine" and "CS Rust Edition" are Craft Studio's. Privacy policy: in the app (About › Privacy
+Minecraft is a trademark of Mojang Synergies AB / Microsoft. "AbhayTheMaster", "Masterix Launcher",
+"CS Engine" and "CS Rust Edition" are AbhayTheMaster's. Privacy policy: in the app (About › Privacy
 policy) and in `PRIVACY_POLICY_en` / `PRIVACY_POLICY_hi`.
 
 <div align="center">
 <br>
-<sub>Made with ❤ by CRAFT STUDIO and the open source community.</sub>
+<sub>Made with ❤ by AbhayTheMaster and the open source community.</sub>
 </div>

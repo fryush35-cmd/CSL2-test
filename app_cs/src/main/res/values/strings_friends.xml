@@ -46,7 +46,7 @@
     <string name="friends_hosting">Hosting</string>
     <string name="friends_in_game">In game</string>
     <string name="friends_sharing_title">Share your world</string>
-    <string name="friends_sharing_launcher">Open your world to LAN in the game. CS Launcher publishes it through e4mc, friends get an invite and join from any network — no VPN.</string>
+    <string name="friends_sharing_launcher">Open your world to LAN in the game. Masterix Launcher publishes it through e4mc, friends get an invite and join from any network — no VPN.</string>
     <string name="friends_sharing_idle">Open your world to LAN to start sharing.</string>
     <string name="friends_sharing_connecting">Connecting to e4mc…</string>
     <string name="friends_sharing_live">Live — friends can join at</string>
@@ -63,7 +63,7 @@
     <string name="host_icon">Server icon</string>
     <string name="host_icon_custom_hint">Put a 64×64 cs-server-icon-custom.png in this profile\'s game folder. Applies at the next game start.</string>
     <string name="host_players">Players (you included): %1$s</string>
-    <string name="host_players_java_cap">The game\'s own LAN limit is 8; CS Launcher lifts it at game start (the CS host agent), so a change here applies when the game is next started. CS Engine worlds set theirs on the in-game Host page.</string>
+    <string name="host_players_java_cap">The game\'s own LAN limit is 8; Masterix Launcher lifts it at game start (the CS host agent), so a change here applies when the game is next started. CS Engine worlds set theirs on the in-game Host page.</string>
     <string name="host_cheats">Allow cheats</string>
     <string name="host_cheats_java">Java: choose it on the game\'s Open to LAN screen. CS Engine: a switch on its Host page.</string>
     <string name="host_relay">Relay (e4mc)</string>
@@ -73,7 +73,7 @@
     <string name="host_tunnel_e4mc">e4mc</string>
     <string name="host_tunnel_e4mc_hint">Secondary: public e4mc relays (QUIC). Random *.e4mc.link address. Access, limit and Kick enforced; custom MOTD not available here.</string>
     <string name="host_tunnel_cs">CS Relay</string>
-    <string name="host_tunnel_cs_hint">Default: Craft Studio\'s relay (india-02, default Minecraft port). Your join address is named after your player (yourname.cscloud.cyou) and needs no port. Access, player limit, Kick and custom MOTD are all enforced at the relay door.</string>
+    <string name="host_tunnel_cs_hint">Default: AbhayTheMaster\'s relay (india-02, default Minecraft port). Your join address is named after your player (yourname.cscloud.cyou) and needs no port. Access, player limit, Kick and custom MOTD are all enforced at the relay door.</string>
     <string name="host_tunnel_cs_note">Relay %1$s. The join address is shown here and copied with one tap while the world is live. The relay only carries the connection; the world runs on this phone.</string>
     <string name="host_copy_ip">Copy IP</string>
     <string name="host_tunnel_cs_short">CS Relay</string>
@@ -106,8 +106,8 @@
     <string name="host_saved">Saved</string>
     <string name="host_upgrade_pro">Upgrade to Pro</string>
     <string name="host_players_pro_hint">Free worlds take up to 12 players. Upgrade to Pro to raise the limit.</string>
-    <string name="host_pro_on">CS Launcher Pro enabled</string>
-    <string name="host_pro_off">CS Launcher Pro disabled</string>
+    <string name="host_pro_on">Masterix Launcher Pro enabled</string>
+    <string name="host_pro_off">Masterix Launcher Pro disabled</string>
     <string name="host_relay_saved_next">Saved — the relay is used the next time a world is shared.</string>
     <string name="host_section_access">Access</string>
     <string name="host_section_world">World</string>
